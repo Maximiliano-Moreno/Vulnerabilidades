@@ -1,0 +1,14 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Transferencia</title>
+</head>
+<body>
+    <!-- Código VULNERABLE (Sin token CSRF) -->
+    <form action="/transferir" method="POST">
+        <input type="hidden" name="cantidad" value="1000">
+        <button>Enviar</button>
+    </form>
+</body>
+</html>

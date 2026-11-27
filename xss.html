@@ -1,0 +1,16 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Prueba XSS</title>
+</head>
+<body>
+    <div id="output"></div>
+
+    <script>
+        // Código VULNERABLE
+        const nombre = location.search.split("=")[1];
+        document.getElementById("output").innerHTML = "Hola " + nombre;
+    </script>
+</body>
+</html>
